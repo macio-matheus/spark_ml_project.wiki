@@ -36,7 +36,7 @@ Instale o pacote findspark:
 `pip install findspark`
 
 Agora abra um caderno python no jupyter e use o seguinte código para teste:
-`import findspark
+import findspark
 findspark.init()
 import pyspark
 import random
@@ -47,4 +47,4 @@ def inside(p):
   return x*x + y*y < 1
 count = sc.parallelize(range(0, num_samples)).filter(inside).count()
 pi = 4 * count / num_samples
-print(pi)`
+print(pi)
