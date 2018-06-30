@@ -7,3 +7,6 @@ Adicionar um arquivo local no cluster:
 
 Listar arquivos do cluster:
 `hadoop fs -ls`
+
+Remover arquivo do cluster:
+`hadoop fs -rm nome_do_arquivo.ext`
