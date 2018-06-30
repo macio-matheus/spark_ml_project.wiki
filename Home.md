@@ -20,13 +20,13 @@ Inicie o servidor do jupyter em segundo plano:
 
 Agora voce precisa liberar a porta do jupyter (8888) no gerenciamento de rede do google cloud:
 
-![](spark_ml_project/wiki/criacao-regra-firewall.png)
+![](https://github.com/macio-matheus/spark_ml_project/raw/master/wiki/criacao-regra-firewall.png)
 
-![](spark_ml_project/wiki/gerenciamento-redes-gcloud.png)
+![](https://github.com/macio-matheus/spark_ml_project/raw/master/wiki/gerenciamento-redes-gcloud.png)
 
 Agora voce ja pode acessar via seu navegador a url do jupyter, lembrando de utilizar o IP do servidor:
 
-![](spark_ml_project/wiki/jupyter.png)
+![](https://github.com/macio-matheus/spark_ml_project/raw/master/wiki/jupyter.png)
 
 # Acessar Spark do Google Cloud via Jupyter
 
