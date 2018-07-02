@@ -3,16 +3,24 @@
 Considerando que voce esta logado no master node.
 
 Criar pasta padrão (default, caso não use um nome de pasta nos comandos posteriores):
-`hdfs dfs -mkdir -p /user/hadoop`
+```
+hdfs dfs -mkdir -p /user/hadoop
+```
 
 Criar pasta especifica:
-`hdfs dfs -mkdir pasta`
+```
+hdfs dfs -mkdir pasta
+```
 
 Adicionar um arquivo local no cluster (se omitir a pasta, vai pra pasta padrão):
-`hdfs dfs -put nome_do_arquivo.ext pasta`
+```
+hdfs dfs -put nome_do_arquivo.ext pasta
+```
 
 Listar arquivos de determinada pasta do cluster (se omitir a pasta, vai pra pasta padrão):
-`hdfs dfs -ls pasta`
+```
+hdfs dfs -ls pasta
+```
 
 # Comandos básicos do HADOOP 3
 
